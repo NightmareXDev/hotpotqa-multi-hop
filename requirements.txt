@@ -1,0 +1,7 @@
+flask
+redis
+scikit-learn
+matplotlib
+pandas
+datasets
+tqdm
